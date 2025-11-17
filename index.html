@@ -7,41 +7,61 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body> 
-    <section class="hero">
-        <div class="hero_text">   
-            <h1>Alejandra Galindo</h1>
-            <h2>Estudiante Front-End</h2>
-            <p>Con visión y disciplina: Diseño, aprendo y crezco en cada línea de código.</p>
-            <a href="#Contactame" class="button_hero">Contactame</a>
-                </div clas="img_hero">
-                    <img src="mipersona.jpg.jpg" alt="Foto Alejandra Galindo">
-                <div>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="site-title">Alejandra Galindo</h1>
+            <p class="site-subtitle">Estudiante Front‑End</p>
         </div>
-        
-    </section>
-    <section id="skills-and-hobbies">
-    <h2>Habilidades & Hobbies</h2>
+    </header>
 
-    <article class="skills">
-        <h3>Habilidades</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Illustrator</li>
-                <li>Photoshop</li>
+    <main>
+        <section class="hero container" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <h2 id="hero-title">Hola, soy Alejandra</h2>
+                    <p>Con visión y disciplina: diseño, aprendo y crezco en cada línea de código.</p>
+                    <a href="#contact" class="btn btn-primary">Contáctame</a>
+                </div>
+
+                <div class="hero-media" aria-hidden="true">
+                    <img src="assets/mipersona.jpg" alt="Retrato de Alejandra" class="portrait">
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="container skills-section" aria-labelledby="skills-title">
+            <h2 id="skills-title">Habilidades</h2>
+            <ul class="skills-list">
+                <li><img src="assets/Icoonos Landing/html-5-svgrepo-com.svg" alt="HTML icon" class="icon"> HTML</li>
+                <li><img src="assets/Icoonos Landing/css-3-svgrepo-com.svg" alt="CSS icon" class="icon"> CSS</li>
+                <li><img src="assets/Icoonos Landing/js-svgrepo-com.svg" alt="JavaScript icon" class="icon"> JavaScript</li>
+                <li><img src="assets/Icoonos Landing/adobe-illustrator-cc-logo-svgrepo-com.svg" alt="Illustrator icon" class="icon"> Illustrator</li>
+                <li><img src="assets/Icoonos Landing/photoshop-cc-logo-svgrepo-com.svg" alt="Photoshop icon" class="icon"> Photoshop</li>
             </ul>
-    </article>
+        </section>
 
-    <article class="hobbies">
-        <h3>Intereses</h3>
-            <ul>
-                <li>Creación contenido</li>
+        <section id="interests" class="container interests-section" aria-labelledby="interests-title">
+            <h2 id="interests-title">Intereses</h2>
+            <ul class="interests-list">
+                <li>Creación de contenido</li>
                 <li>Arte</li>
-                <li>Video juegos</li>
+                <li>Videojuegos</li>
                 <li>Aprender nuevos idiomas</li>
-                </ul>
-    </article>
-    </section>
+            </ul>
+        </section>
+
+        <section id="contact" class="container contact-section" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contacto</h2>
+            <p>¿Quieres trabajar conmigo o preguntar algo? Escríbeme por correo o redes.</p>
+            <a class="btn" href="mailto:tu-email@ejemplo.com">Enviar email</a>
+        </section>
+    </main>
+
+    <footer id="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2025 Alejandra Galindo — Todos los derechos reservados</p>
+        </div>
+    </footer>
 </body>
 </html>

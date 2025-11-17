@@ -1,0 +1,134 @@
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0
+}
+html,body{height:100%}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;color:#1f2937;background:#f9fafb}
+
+:root{
+    --max-width:1100px;
+    --accent:#17b5e5;
+    --muted:#6b7280;
+    --bg:#ffffff;
+}
+
+.container{
+    max-width:var(--max-width);
+    margin:0 auto;
+    padding:2rem 1rem;
+    }
+
+.site-header{
+    background:var(--bg);
+    border-bottom:1px solid #e6e9ee;
+    }
+
+.site-title{
+    color:var(--accent);
+    font-size:1.55rem;
+    font-weight:700;
+}
+.site-subtitle{color:var(--muted);margin-top:0.25rem}
+
+.hero{
+    background:linear-gradient(180deg,#ffffff 0%, #fbfeff 100%);
+}
+.hero-inner{
+    display:flex;flex-direction:column;
+    align-items:center;
+    gap:1.5rem
+}
+.hero-copy{
+    flex:1;
+    text-align:center
+}
+.hero-copy h2{
+    font-size:1.5rem;
+    margin-bottom:0.5rem
+}
+.hero-copy p{
+    color:var(--muted);
+    margin-bottom:1rem
+}
+.hero-media{
+    display:flex;
+    align-items:center;
+    justify-content:center}
+
+.portrait{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:150px;
+    border:4px solid #17b5e5;
+    box-shadow:0 6px 20px rgba(23,181,229,0.08)
+}
+
+.btn{
+    display:inline-block;
+    padding:0.5rem 1rem;
+    border-radius:8px;
+    background:var(--accent);
+    color: white;
+    text-decoration:none
+}
+.btn-primary{
+    background:var(--accent);
+    color:white ;
+    border-color:transparent
+}
+    
+
+.skills-section{
+    background:var(--bg);
+    border-top:1px solid #eef2f6;
+    border-bottom:1px solid #eef2f6
+}
+.skills-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.75rem;
+    list-style:none;
+    margin-top:1rem
+}
+
+.skills-list li{
+    display:inline-flex;
+    align-items:center;
+    gap:0.5rem;
+    padding:0.5rem 0.75rem;
+    background:#f8fafc;
+    border-radius:8px;
+    border:1px solid #eef2f6;
+    color:#0f1724}
+
+.icon{
+    width:20px;
+    height:20px
+}
+
+.interests-section{
+    padding-top:0
+}
+
+.interests-list{
+    list-style:disc;
+    margin-left:1.25rem;
+    color:black;
+    margin-top:0.5rem
+}
+
+.contact-section .btn{
+    margin-top:0.5rem
+}
+
+#site-footer{
+    background:transparent;
+    padding:1.25rem 0
+}
+.footer-content{
+    color:var(--muted);
+    text-align:center;
+    font-size:0. ninerem
+}
